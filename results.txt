@@ -1,0 +1,73 @@
+RNN Final Test F1 Score: 0.8632
+LSTM Final Test F1 Score: 0.8721
+True tag distribution:
+  O              :  1057 (73.20%)
+  B_movie        :    99 ( 6.86%)
+  I_movie        :    99 ( 6.86%)
+  B_person       :    25 ( 1.73%)
+  B_director     :    22 ( 1.52%)
+  I_director     :    19 ( 1.32%)
+  I_person       :    17 ( 1.18%)
+  B_producer     :    15 ( 1.04%)
+  B_country      :    15 ( 1.04%)
+  B_mpaa_rating  :    13 ( 0.90%)
+  B_cast         :    11 ( 0.76%)
+  I_cast         :    11 ( 0.76%)
+  B_language     :    11 ( 0.76%)
+  I_producer     :    11 ( 0.76%)
+  B_subject      :     7 ( 0.48%)
+  I_subject      :     5 ( 0.35%)
+  B_genre        :     2 ( 0.14%)
+  I_language     :     2 ( 0.14%)
+  B_char         :     1 ( 0.07%)
+  I_char         :     1 ( 0.07%)
+  B_location     :     1 ( 0.07%)
+
+  Pred tag distribution:
+  O              :  1063 (73.61%)
+  I_movie        :   100 ( 6.93%)
+  B_movie        :    94 ( 6.51%)
+  B_person       :    27 ( 1.87%)
+  B_director     :    23 ( 1.59%)
+  I_person       :    21 ( 1.45%)
+  I_director     :    20 ( 1.39%)
+  B_country      :    15 ( 1.04%)
+  B_producer     :    14 ( 0.97%)
+  B_mpaa_rating  :    13 ( 0.90%)
+  B_cast         :    11 ( 0.76%)
+  B_language     :    10 ( 0.69%)
+  I_producer     :    10 ( 0.69%)
+  I_cast         :     9 ( 0.62%)
+  B_subject      :     7 ( 0.48%)
+  I_subject      :     4 ( 0.28%)
+  B_genre        :     2 ( 0.14%)
+  I_language     :     1 ( 0.07%)
+
+  Tag distribution and weights:
+  O              : count= 8294 (72.08%), weight=0.050
+  I_movie        : count=  894 ( 7.77%), weight=0.460
+  B_movie        : count=  796 ( 6.92%), weight=0.516
+  B_person       : count=  150 ( 1.30%), weight=2.740
+  B_director     : count=  151 ( 1.31%), weight=2.721
+  I_person       : count=  139 ( 1.21%), weight=2.956
+  I_director     : count=  138 ( 1.20%), weight=2.978
+  B_producer     : count=  135 ( 1.17%), weight=3.044
+  B_country      : count=  122 ( 1.06%), weight=3.368
+  B_mpaa_rating  : count=  113 ( 0.98%), weight=3.637
+  B_language     : count=   96 ( 0.83%), weight=4.281
+  I_producer     : count=   93 ( 0.81%), weight=4.419
+  B_cast         : count=   79 ( 0.69%), weight=5.202
+  I_cast         : count=   78 ( 0.68%), weight=5.268
+  B_subject      : count=   79 ( 0.69%), weight=5.202
+  B_genre        : count=   63 ( 0.55%), weight=6.523
+  I_subject      : count=   23 ( 0.20%), weight=17.866
+  I_language     : count=   14 ( 0.12%), weight=29.352
+  B_char         : count=   10 ( 0.09%), weight=41.093
+  I_mpaa_rating  : count=   10 ( 0.09%), weight=41.093
+  I_country      : count=   11 ( 0.10%), weight=37.357
+  I_char         : count=    4 ( 0.03%), weight=102.732
+  B_release_year : count=    4 ( 0.03%), weight=102.732
+  I_genre        : count=    5 ( 0.04%), weight=82.186
+  I_release_year : count=    3 ( 0.03%), weight=136.976
+  B_location     : count=    1 ( 0.01%), weight=410.929
+  I-movie        : count=    1 ( 0.01%), weight=616.393
